@@ -1,4 +1,3 @@
-
 import { useState } from 'react';
 
 const menuItems = [
@@ -13,7 +12,41 @@ const menuItems = [
 ];
 
 function App() {
+  const [universitySelected, setUniversitySelected] = useState(false);
   const [activePage, setActivePage] = useState('Главная');
+
+  if (!universitySelected) {
+    return (
+      <main className="onboarding">
+        <div className="onboarding-content">
+          <h1 className="logo">UNIcorE</h1>
+          <p className="subtitle">Student Platform</p>
+
+          <h2>Добро пожаловать!</h2>
+          <p>Твоя учёба — под контролем.</p>
+
+          <div className="university-card">
+            <span>ВАШ УНИВЕРСИТЕТ</span>
+            <h3>IUTH</h3>
+            <p>
+              Халықаралық туризм және
+              меймандостық университеті
+            </p>
+            <span>Казахстан</span>
+          </div>
+
+          <button
+            className="primary-button"
+            onClick={() => setUniversitySelected(true)}
+          >
+            Продолжить
+          </button>
+
+          <p className="beta-label">UNIcorE Beta 0.0.6</p>
+        </div>
+      </main>
+    );
+  }
 
   return (
     <div className="app">
@@ -43,7 +76,7 @@ function App() {
         <header className="topbar">
           <div>
             <h2>{activePage}</h2>
-            <p>Добро пожаловать в UNIcorE</p>
+            <p>IUTH · UNIcorE</p>
           </div>
           <div className="user-profile">Студент</div>
         </header>
