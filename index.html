@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#292E32">
+  <meta name="description" content="UNIcorE — мобильный помощник студента">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>UNIcorE — Student Helper</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">U</div><div><strong>UNIcorE</strong><small>STUDENT SPACE · BETA 0.0.7</small></div></div>
+      <button class="avatar" aria-label="Профиль" data-page="profile">U</button>
+    </header>
+
+    <main id="main" class="main-content">
+      <section class="page active" id="dashboard">
+        <div class="welcome"><div><p class="eyebrow">ПОНЕДЕЛЬНИК, 21 ДЕКАБРЯ</p><h1>Привет, студент 👋</h1><p class="muted">Твоя учёба — в одном пространстве.</p></div></div>
+        <div class="section-heading"><h2>Обзор</h2><span class="tiny-pill">DEMO DATA</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-label">Текущий GPA</span><strong>2.61</strong><small>из 4.00</small></article>
+          <article class="stat-card"><span class="stat-label">Кредиты</span><strong>106</strong><small>накоплено</small></article>
+          <article class="stat-card"><span class="stat-label">Статус</span><strong class="status">Активен</strong><small>демо-профиль</small></article>
+          <article class="stat-card"><span class="stat-label">Задачи</span><strong>3</strong><small>на этой неделе</small></article>
+        </div>
+        <div class="section-heading"><h2>Ближайшие занятия</h2><button class="text-btn" data-page="schedule">Все</button></div>
+        <article class="lesson-card"><div class="lesson-time"><strong>08:30</strong><span>10:00</span></div><div class="lesson-info"><b>Маркетинг</b><span>Лекция · Аудитория 204</span><small>Пример расписания</small></div><span class="dot"></span></article>
+        <article class="lesson-card"><div class="lesson-time"><strong>10:15</strong><span>11:45</span></div><div class="lesson-info"><b>Менеджмент</b><span>Практика · Аудитория 312</span><small>Пример расписания</small></div><span class="dot"></span></article>
+        <div class="section-heading"><h2>Быстрый доступ</h2></div>
+        <div class="quick-grid">
+          <button class="quick-card" data-page="grades"><span>▤</span><b>Оценки</b></button>
+          <button class="quick-card" data-page="progress"><span>◷</span><b>Прогресс</b></button>
+          <button class="quick-card" data-page="materials"><span>▧</span><b>Материалы</b></button>
+          <button class="quick-card" data-page="helper"><span>✦</span><b>Helper</b></button>
+        </div>
+        <div class="notice"><span>ⓘ</span><p>Это мобильная демонстрационная версия. Данные пока не синхронизируются с Platonus или Moodle.</p></div>
+      </section>
+
+      <section class="page" id="schedule"><div class="page-head"><p class="eyebrow">МОЯ УЧЁБА</p><h1>Расписание</h1><p class="muted">Занятия на неделю</p></div><div class="week-row"><button class="day selected">ПН< b>21</b></button><button class="day">ВТ<b>22</b></button><button class="day">СР<b>23</b></button><button class="day">ЧТ<b>24</b></button><button class="day">ПТ<b>25</b></button><button class="day">СБ<b>26</b></button></div><div class="empty-state"><div class="empty-icon">▦</div><h3>Расписание на выбранный день</h3><p>Здесь будут отображаться пары из твоего расписания. Пока показаны демонстрационные занятия на главной.</p></div></section>
+
+      <section class="page" id="grades"><div class="page-head"><p class="eyebrow">РЕЗУЛЬТАТЫ</p><h1>Оценки</h1><p class="muted">Успеваемость по предметам</p></div><div class="grade-card"><div><b>Маркетинг</b><small>Текущая оценка</small></div><strong>85</strong></div><div class="grade-card"><div><b>Менеджмент</b><small>Текущая оценка</small></div><strong>78</strong></div><div class="grade-card"><div><b>Тауартану</b><small>Текущая оценка</small></div><strong>82</strong></div><div class="notice"><span>ⓘ</span><p>Оценки примерные. Для реальных данных потребуется разрешённое подключение к Platonus.</p></div></section>
+
+      <section class="page" id="progress"><div class="page-head"><p class="eyebrow">АКАДЕМИЧЕСКИЙ ПРОГРЕСС</p><h1>Мой прогресс</h1></div><article class="progress-card"><div class="progress-top"><span>GPA</span><b>2.61 / 4.00</b></div><div class="progress-track"><i style="width:65.25%"></i></div><p class="muted">Демонстрационное значение</p></article><div class="info-row"><span>Накопленные кредиты</span><b>106</b></div><div class="info-row"><span>Академический статус</span><b>Активен</b></div><div class="info-row"><span>Цель GPA</span><b>3.00</b></div><div class="notice"><span>✦</span><p>UNIcorE может помочь рассчитать, какие оценки нужны для достижения целевого GPA.</p></div></section>
+
+      <section class="page" id="materials"><div class="page-head"><p class="eyebrow">УЧЕБНЫЙ ЦЕНТР</p><h1>Материалы</h1><p class="muted">Твои учебные файлы и ресурсы</p></div><div class="empty-state"><div class="empty-icon">▤</div><h3>Пока нет материалов</h3><p>Позже здесь можно будет хранить конспекты, презентации, документы и ссылки на Moodle.</p></div></section>
+
+      <section class="page" id="helper"><div class="page-head"><p class="eyebrow">UNIcore HELPER</p><h1>Чем помочь?</h1><p class="muted">Спокойный помощник для учёбы — без лишних уведомлений.</p></div><div class="helper-card"><div class="helper-symbol">✦</div><h3>Учись в своём темпе</h3><p>Задай вопрос по теме, попроси объяснить сложный материал или составить план подготовки.</p><textarea id="question" placeholder="Например: объясни основы маркетинга..."></textarea><button class="primary-btn" id="askBtn">Отправить вопрос</button><p id="helperReply" class="helper-reply">Пока Helper работает в демонстрационном режиме. Подключение AI появится позже.</p></div></section>
+
+      <section class="page" id="university"><div class="page-head"><p class="eyebrow">IUTH</p><h1>Университет</h1><p class="muted">Информация об университете</p></div><div class="menu-card"><b>Халықаралық туризм және меймандостық университеті</b><p>Университетская информация будет собрана в отдельном разделе.</p></div><div class="info-row"><span>Моя программа</span><b>6B11104</b></div><div class="info-row"><span>Направление</span><b>Қонақ үй және мейрамхана бизнесі</b></div><div class="menu-card"><b>Platonus Connect</b><p>Подключение будет доступно после получения официального способа интеграции.</p></div><div class="menu-card"><b>Moodle</b><p>Связь с учебной платформой — через разрешённую интеграцию.</p></div></section>
+
+      <section class="page" id="profile"><div class="page-head"><p class="eyebrow">АККАУНТ</p><h1>Профиль</h1></div><div class="profile-card"><div class="profile-avatar">U</div><h2>Студент UNIcorE</h2><p class="muted">Демонстрационный профиль</p></div><div class="info-row"><span>Университет</span><b>IUTH</b></div><div class="info-row"><span>Программа</span><b>6B11104</b></div><div class="info-row"><span>Версия</span><b>Beta 0.0.7</b></div><button class="menu-card setting-button" data-page="settings">Настройки <span>›</span></button></section>
+
+      <section class="page" id="settings"><div class="page-head"><p class="eyebrow">ПЕРСОНАЛИЗАЦИЯ</p><h1>Настройки</h1></div><div class="menu-card"><b>Тема оформления</b><div class="theme-options"><button data-theme="light">Светлая</button><button data-theme="dark">Тёмная</button><button data-theme="system">Системная</button></div></div><div class="menu-card"><b>О приложении</b><p>UNIcorE Mobile · Beta 0.0.7</p><p>Student Helper для университетской жизни.</p></div></section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+      <button class="nav-item active" data-page="dashboard"><span>⌂</span><small>Главная</small></button>
+      <button class="nav-item" data-page="schedule"><span>▦</span><small>Расписание</small></button>
+      <button class="nav-item" data-page="grades"><span>▤</span><small>Оценки</small></button>
+      <button class="nav-item" data-page="helper"><span>✦</span><small>Helper</small></button>
+      <button class="nav-item" data-page="university"><span>⌂</span><small>Универ</small></button>
+    </nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

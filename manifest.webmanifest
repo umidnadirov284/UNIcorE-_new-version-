@@ -1,0 +1,10 @@
+{
+  "name": "UNIcorE Student Helper",
+  "short_name": "UNIcorE",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f4f1",
+  "theme_color": "#292e32",
+  "description": "Мобильный помощник студента",
+  "icons": []
+}
